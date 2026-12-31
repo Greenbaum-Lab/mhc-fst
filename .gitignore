@@ -1,2 +1,11 @@
 __pycache__/
 *.pyc
+
+results/components.npz
+results/genes.csv
+results/*_detail.tsv
+results/*.png
+results/*.svg
+data/*.gtf.gz
+*.out
+*.err

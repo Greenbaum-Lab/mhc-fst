@@ -1,0 +1,12 @@
+{
+	"polygon_a": "Europe",
+	"polygon_b": "East Asia",
+	"time_bin_width": 1000,
+	"min_samples": 10,
+	"gene_biotypes": ["protein_coding"],
+	"band_level": 0.95,
+	"band_levels": [0.5, 0.6, 0.7, 0.8, 0.9, 0.95],
+	"gene_reference_count": 1000,
+	"chunk_size": 10000,
+	"threads": 8
+}
