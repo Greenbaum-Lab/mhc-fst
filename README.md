@@ -9,6 +9,7 @@ spanning 1,000-8,000 years before present, 1,736 individuals.
 ```
 pipeline/    reads the genotypes once into per variant Weir & Cockerham
              components, then builds every results table from them
+dora_scan/   the gene scan, vendored from DORA
 figures/     the figures, each reading only the results tables
 data/        cohort, annotation
 results/     tables the pipeline writes; the large ones are not tracked
@@ -31,9 +32,8 @@ compares every gene against runs of genic variants matched to its own
 variant count. Writes `results/scan_genic_null.tsv` and a per window detail
 file carrying each gene's null percentile and interval.
 
-DORA is a dependency, not part of this repository. Clone
-`carrowkeel/dora_beta` beside this one; `run_scan.sh` expects it at
-`../dora_beta_main/dora_beta-main`.
+The scan code lives in `dora_scan/`, vendored from `carrowkeel/dora_beta`
+so this repository runs on its own. See `dora_scan/PROVENANCE.md`.
 
 ## Running
 

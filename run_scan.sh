@@ -28,7 +28,7 @@ fi
 CONDA_MODULES=(spack-huji spack/all miniconda3)
 CONDA_ENV=adna
 GENOTYPE_PREFIX=$(cd "$PIPELINE_DIR/../.." && pwd)/poseidon_aadr/Poseidon_AADR_v62
-SCAN_DIR=$(cd "$PIPELINE_DIR/.." && pwd)/dora_beta_main/dora_beta-main
+SCAN_DIR=$PIPELINE_DIR
 COHORT=$PIPELINE_DIR/data/regions_nweur_eas.cohort.json
 ANNOTATION=$PIPELINE_DIR/data/gencode19_protein_coding.bed
 RESULTS_DIR=$PIPELINE_DIR/results
@@ -46,7 +46,7 @@ conda activate "$CONDA_ENV"
 cd "$SCAN_DIR"
 
 echo "host $(hostname), started $(date)"
-python3 scan/cli.py between-fst-genic-null \
+python3 dora_scan/cli.py between-fst-genic-null \
 	--plink "$GENOTYPE_PREFIX" \
 	--cohort "$COHORT" \
 	--annotation "$ANNOTATION" \
